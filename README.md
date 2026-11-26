@@ -109,3 +109,7 @@ MIT. Copyright (c) 2026 RBL Industries LLC. See [LICENSE](LICENSE).
 - [unicode-codepoint-breakdown](https://github.com/0xelitesystem/unicode-codepoint-breakdown) - what each code point in a label actually is.
 - [url-parser-and-query-editor](https://github.com/0xelitesystem/url-parser-and-query-editor) - the rest of the URL around the host.
 - [domain-and-dns-basics-reference](https://github.com/0xelitesystem/domain-and-dns-basics-reference) - how a name becomes a DNS lookup.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
